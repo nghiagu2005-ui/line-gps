@@ -1,5 +1,5 @@
-# Writes the entry text for its make.fun bounty to
-# /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
+# Entry program for the Where the GPS Finally Gives Up bounty: writes
+# the line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 import os
 
 TEXT = 'Recalculating... recalculating... You know what? You live here now. I have updated your home address to this roundabout. Good luck in there.'
